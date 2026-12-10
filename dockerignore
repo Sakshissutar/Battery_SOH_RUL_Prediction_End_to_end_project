@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.git/
+.venv/
+venv/
+.env
+*.h5
+*.ipynb
+artifacts/raw.csv
+artifacts/cycle_data.csv
+sample_inputs/
+_*.csv
