@@ -1,0 +1,8 @@
+[ 2026-12-09 15:19:40,743 ] 28 root - INFO - Entered the data ingestion method or component
+[ 2026-12-09 15:19:40,764 ] 31 root - INFO - Read the dataset as dataframe
+[ 2026-12-09 15:19:40,947 ] 37 root - INFO - Train test split initiated
+[ 2026-12-09 15:19:41,145 ] 43 root - INFO - Ingestion of the data is completed
+[ 2026-12-09 15:19:41,166 ] 49 root - INFO - Read train and test data completed
+[ 2026-12-09 15:19:41,282 ] 38 root - INFO - Data transformation object created successfully
+[ 2026-12-09 15:19:41,308 ] 38 root - INFO - Data transformation object created successfully
+[ 2026-12-09 15:19:41,314 ] 59 root - INFO - Preprocessor pickle file saved

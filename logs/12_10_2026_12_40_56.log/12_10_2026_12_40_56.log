@@ -1,0 +1,10 @@
+[ 2026-12-10 12:40:56,713 ] 97 werkzeug - INFO - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.8.176:5000
+[ 2026-12-10 12:40:56,713 ] 97 werkzeug - INFO - Press CTRL+C to quit
+[ 2026-12-10 12:41:13,218 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:41:13] "GET /predictdata HTTP/1.1" 200 -
+[ 2026-12-10 12:41:13,257 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:41:13] "GET /favicon.ico HTTP/1.1" 404 -
+[ 2026-12-10 12:41:24,942 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:41:24] "GET / HTTP/1.1" 200 -
+[ 2026-12-10 12:41:28,461 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:41:28] "GET / HTTP/1.1" 200 -
+[ 2026-12-10 12:41:30,510 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:41:30] "GET /predictdata HTTP/1.1" 200 -
