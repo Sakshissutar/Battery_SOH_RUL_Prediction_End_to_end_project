@@ -24,8 +24,8 @@ class PredictPipeline:
             "pred_curve": (cycles["pred_soh"] * 100).tolist(),
         }
     
-if __name__ == "__main__":
-    import pandas as pd
-    df = pd.read_csv("C:/SOH_Prediction_Data_Science_project/Dataset/B18_cycle_60.csv")          # any discharge CSV
-    result = PredictPipeline().Predict(features=df)
-    print("SOH:", round(result["soh"], 1), "%  |", result["status"])
+# if __name__ == "__main__":
+#     import pandas as pd
+#     df = pd.read_csv("C:/SOH_Prediction_Data_Science_project/Dataset/B18_cycle_60.csv")          # any discharge CSV
+#     result = PredictPipeline().Predict(features=df)
+#     print("SOH:", round(result["soh"], 1), "%  |", result["status"])

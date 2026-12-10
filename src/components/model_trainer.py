@@ -61,8 +61,8 @@ class ModelTrainer:
         logging.info(f"Saved {best}")
         return best
     
-if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
-    best = ModelTrainer().initiate_model_trainer(os.path.join("artifacts", "cycle_data.csv"))
-    print("Best model:", best)
-    print("Model file exists:", os.path.exists(os.path.join("artifacts", "model.pkl")))
+# if __name__ == "__main__":
+#     logging.basicConfig(level=logging.INFO)
+#     best = ModelTrainer().initiate_model_trainer(os.path.join("artifacts", "cycle_data.csv"))
+#     print("Best model:", best)
+#     print("Model file exists:", os.path.exists(os.path.join("artifacts", "model.pkl")))

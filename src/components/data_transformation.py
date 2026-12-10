@@ -87,12 +87,12 @@ class DataTransformation:
         logging.info(f"Cycle table: {data.shape}")
         return self.config.cycle_data_path
 
-if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
-    cycle_path = DataTransformation().initiate_data_transformation(os.path.join("artifacts", "raw.csv"))
+# if __name__ == "__main__":
+#     logging.basicConfig(level=logging.INFO)
+#     cycle_path = DataTransformation().initiate_data_transformation(os.path.join("artifacts", "raw.csv"))
 
-    data = pd.read_csv(cycle_path)
-    print("Shape:", data.shape)
-    print("Cycles per battery:\n", data["battery_id"].value_counts().sort_index())
-    print("Missing feature values:\n", data[FEATURES].isna().sum())
-    print(data[FEATURES + ["SOH"]].corr()["SOH"].round(2))
+#     data = pd.read_csv(cycle_path)
+#     print("Shape:", data.shape)
+#     print("Cycles per battery:\n", data["battery_id"].value_counts().sort_index())
+#     print("Missing feature values:\n", data[FEATURES].isna().sum())
+#     print(data[FEATURES + ["SOH"]].corr()["SOH"].round(2))

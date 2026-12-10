@@ -28,12 +28,12 @@ class DataIngestion:
         logging.info(f"Saved {len(raw)} rows from {len(frames)} batteries")
         return self.config.raw_data_path
 
-if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO)
-    raw_path = DataIngestion().initiate_data_ingestion("Dataset")
+# if __name__ == "__main__":
+#     logging.basicConfig(level=logging.INFO)
+#     raw_path = DataIngestion().initiate_data_ingestion("Dataset")
 
-    df = pd.read_csv(raw_path)
-    print("Saved to:", raw_path)
-    print("Shape:", df.shape)
-    print("Rows per battery:\n", df["battery_id"].value_counts().sort_index())
-    print("Missing values:", int(df.isna().sum().sum()))
+#     df = pd.read_csv(raw_path)
+#     print("Saved to:", raw_path)
+#     print("Shape:", df.shape)
+#     print("Rows per battery:\n", df["battery_id"].value_counts().sort_index())
+#     print("Missing values:", int(df.isna().sum().sum()))
