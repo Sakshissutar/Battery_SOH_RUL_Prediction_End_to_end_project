@@ -2,6 +2,8 @@
 
 Predicts the **State of Health (SOH)** of lithium-ion batteries from a single discharge cycle, estimates **remaining useful life (RUL)**, and shows everything in an interactive Streamlit dashboard. Containerised with Docker and deployed on AWS EC2.
 
+![App Dashboard Screenshot](assets/dashboard_preview.png)
+[View Project Documentation (PDF)](assets/dashboard_soh.pdf)
 ## What it does
 
 - **SOH %** on a colour-coded gauge, with a status label (Healthy / Degrading / Replace now)
