@@ -61,32 +61,12 @@ Random Forest per held-out battery:
 | B47 | 0.025 | 0.77 |
 | B48 | 0.024 | 0.64 |
 
-<!-- Check these against artifacts/lobo_results.csv after you train, and update if they differ. -->
-
-## Project structure
-
-```
-src/
-  components/
-    data_ingestion.py        # read battery files, add battery_id
-    data_transformation.py   # cleaning + cycle-level features
-    model_trainer.py         # leave-one-battery-out, model selection, save model
-    rul.py                   # remaining-life estimate and status
-  pipeline/
-    train_pipeline.py        # runs ingestion -> transformation -> training
-    predict_pipeline.py      # loads the model and predicts from a discharge CSV
-  utils.py
-dashboard.py                 # Streamlit app
-Dockerfile
-```
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt
 
-# 1. Put the battery files in Dataset/  (named like B05_discharge_soh.csv)
-# 2. Train
 python -m src.pipeline.train_pipeline
 
 # 3. Start the dashboard
