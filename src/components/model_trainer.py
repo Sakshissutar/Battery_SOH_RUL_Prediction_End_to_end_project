@@ -19,7 +19,7 @@ class ModelTrainerConfig:
 
 
 def make_models():
-    fill = lambda: SimpleImputer(strategy="median")   # fills any missing feature value
+    fill = lambda: SimpleImputer(strategy="median")  
     return {
         "ridge": make_pipeline(fill(), StandardScaler(), Ridge(alpha=1.0)),
         "random_forest": make_pipeline(fill(), RandomForestRegressor(n_estimators=300, random_state=42)),
@@ -35,7 +35,6 @@ class ModelTrainer:
     def initiate_model_trainer(self, cycle_data_path):
         data = pd.read_csv(cycle_data_path)
 
-        # Leave-one-battery-out: train on all other batteries, test on the one left out
         rows = []
         for held_out in data["battery_id"].unique():
             train = data[data["battery_id"] != held_out]
@@ -53,7 +52,6 @@ class ModelTrainer:
         summary = results.groupby("model")[["MAE", "R2"]].mean().round(4)
         print("\nMean over held-out batteries:\n", summary)
 
-        # Pick the best model, retrain it on ALL batteries, save it
         best = summary["MAE"].idxmin()
         final = make_models()[best].fit(data[FEATURES], data["SOH"])
         save_object(self.config.model_path, final)

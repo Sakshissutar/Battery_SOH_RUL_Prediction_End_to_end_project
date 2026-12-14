@@ -23,12 +23,12 @@ def _cycle_features(g):
     t, v = g["time"].values, g["terminal_voltage"].values
     i, temp = g["terminal_current"].values, g["temperature"].values
 
-    load = np.where(np.abs(i) > 0.5)[0]                      # first row where load is applied
+    load = np.where(np.abs(i) > 0.5)[0]                     
     k = load[0] if len(load) else 0
     t40, t37, t35 = (_first_time_below(t, v, x) for x in (4.0, 3.7, 3.5))
 
     return pd.Series({
-        "ir_proxy": (v[0] - v[k]) / abs(i[k]) if len(load) else np.nan,   # internal resistance
+        "ir_proxy": (v[0] - v[k]) / abs(i[k]) if len(load) else np.nan, 
         "t_4p0_to_3p7": t37 - t40,
         "t_3p7_to_3p5": t35 - t37,
         "v_at_600s": np.interp(600, t, v),
@@ -44,11 +44,11 @@ def get_cycle_features(df):
     missing = [c for c in RAW_COLS if c not in df.columns]
     if missing:
         raise ValueError(f"Missing columns: {missing}")
-    if "cycle" not in df.columns:                             # single-cycle upload
+    if "cycle" not in df.columns:                            
         df = df.assign(cycle=1)
 
     out = df.groupby("cycle")[RAW_COLS].apply(_cycle_features).reset_index()
-    if "SOH" in df.columns:                                   # keep the label when we have it (training)
+    if "SOH" in df.columns:                                 
         out = out.merge(df.groupby("cycle")["SOH"].first().reset_index(), on="cycle")
     return out
 

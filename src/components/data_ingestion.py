@@ -19,12 +19,12 @@ class DataIngestion:
         for f in sorted(os.listdir(data_dir)):
             if f.endswith("_discharge_soh.csv"):
                 d = pd.read_csv(os.path.join(data_dir, f))
-                d["battery_id"] = f.split("_")[0]          # NEW: remember which battery each row came from
+                d["battery_id"] = f.split("_")[0]          
                 frames.append(d)
 
         raw = pd.concat(frames, ignore_index=True)
         os.makedirs("artifacts", exist_ok=True)
-        raw.to_csv(self.config.raw_data_path, index=False)  # no random split here; the trainer splits by battery
+        raw.to_csv(self.config.raw_data_path, index=False)  
         logging.info(f"Saved {len(raw)} rows from {len(frames)} batteries")
         return self.config.raw_data_path
 
