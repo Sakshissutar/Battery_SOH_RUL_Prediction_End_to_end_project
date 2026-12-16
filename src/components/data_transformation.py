@@ -28,7 +28,7 @@ def _cycle_features(g):
     t40, t37, t35 = (_first_time_below(t, v, x) for x in (4.0, 3.7, 3.5))
 
     return pd.Series({
-        "ir_proxy": (v[0] - v[k]) / abs(i[k]) if len(load) else np.nan, 
+        "ir_proxy": (v[0] - v[k]) / abs(i[k]) if len(load) else np.nan,
         "t_4p0_to_3p7": t37 - t40,
         "t_3p7_to_3p5": t35 - t37,
         "v_at_600s": np.interp(600, t, v),
