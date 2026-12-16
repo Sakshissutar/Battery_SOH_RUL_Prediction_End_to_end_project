@@ -1,0 +1,4 @@
+[ 2026-12-10 11:13:37,418 ] 50 root - INFO - Read train and test data completed
+[ 2026-12-10 11:13:37,573 ] 39 root - INFO - Data transformation object created successfully
+[ 2026-12-10 11:13:37,597 ] 39 root - INFO - Data transformation object created successfully
+[ 2026-12-10 11:13:37,603 ] 60 root - INFO - Preprocessor pickle file saved

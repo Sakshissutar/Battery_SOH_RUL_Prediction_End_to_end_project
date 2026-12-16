@@ -1,0 +1,9 @@
+[ 2026-12-10 12:51:28,898 ] 97 werkzeug - INFO - WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.8.176:5000
+[ 2026-12-10 12:51:28,898 ] 97 werkzeug - INFO - Press CTRL+C to quit
+[ 2026-12-10 12:51:36,422 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:51:36] "GET / HTTP/1.1" 200 -
+[ 2026-12-10 12:51:42,928 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:51:42] "GET /predict HTTP/1.1" 200 -
+[ 2026-12-10 12:52:16,775 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:52:16] "POST /predict HTTP/1.1" 200 -
+[ 2026-12-10 12:52:16,775 ] 97 werkzeug - INFO - 127.0.0.1 - - [10/Dec/2026 12:52:16] "POST /predict HTTP/1.1" 200 -
